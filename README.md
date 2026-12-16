@@ -32,7 +32,7 @@ Działa na: Przystanek Duży Pokój (przystanekduzypokoj.pl) od 13.12.2026.
 ## Instalacja u klienta
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/jakubpustelnik111/kompas@__SHA__/dist/kompas.min.js"
+<script src="https://cdn.jsdelivr.net/gh/jakubpustelnik111/KOMPAS@1c38600a6d02c6c1399a3a25b14c3fd0e6d14f9f/dist/kompas.min.js"
         data-site="klucz-klienta" data-polityka="/polityka-prywatnosci#analityka" defer></script>
 ```
 Szczegóły: [`docs/instalacja.md`](docs/instalacja.md). Nowy klient krok po kroku: [`docs/nowy-klient.md`](docs/nowy-klient.md).

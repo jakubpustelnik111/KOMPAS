@@ -33,7 +33,7 @@ insert into kompas_strony (site, nazwa, domeny, marka, cel, lejek, clarity, kont
 ## 3. Kod dla strony
 Wyślij osobie od strony klienta `docs/instalacja.md` i linijkę z wpisanym kluczem:
 ```html
-<script src="https://cdn.jsdelivr.net/gh/jakubpustelnik111/kompas@__SHA__/dist/kompas.min.js"
+<script src="https://cdn.jsdelivr.net/gh/jakubpustelnik111/KOMPAS@1c38600a6d02c6c1399a3a25b14c3fd0e6d14f9f/dist/kompas.min.js"
         data-site="pracownia-kowalski" data-polityka="/polityka-prywatnosci#analityka" data-kolor="#1f3a5f" defer></script>
 ```
 Dla Clarity dodaj `data-clarity="<id projektu>"`.

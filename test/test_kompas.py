@@ -114,7 +114,7 @@ with sync_playwright() as p:
     ctx.close()
     b.close()
 
-json.dump(zdarzenia, open("./zdarzenia-demo.json", "w"), ensure_ascii=False)
+# zdarzenia z testu zostają w pamięci (bez zapisu do pliku)
 srv.shutdown()
 bad = [w for w in wyniki if not w[1]]
 print(f"\n{len(wyniki) - len(bad)}/{len(wyniki)} testów OK")

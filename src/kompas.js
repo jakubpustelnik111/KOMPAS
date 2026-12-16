@@ -1,6 +1,6 @@
 /*! Kompas 2.0 – analiza zachowań odwiedzających (baner zgody + pomiar + opcjonalnie Microsoft Clarity)
  * Instalacja – jedna linijka przed </body> (adres z docs/instalacja.md, przypięty do wersji):
- *   <script src="https://cdn.jsdelivr.net/gh/jakubpustelnik111/kompas@__SHA__/dist/kompas.min.js"
+ *   <script src="https://cdn.jsdelivr.net/gh/jakubpustelnik111/KOMPAS@1c38600a6d02c6c1399a3a25b14c3fd0e6d14f9f/dist/kompas.min.js"
  *           data-site="nazwa-klienta" data-polityka="/polityka-prywatnosci#analityka" defer></script>
  *
  * Atrybuty (wszystkie poza data-site są opcjonalne):
